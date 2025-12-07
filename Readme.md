@@ -1,6 +1,6 @@
 # Bank Management System (C++)
 
-A complete console-based banking system built with pure C++ (no classes/OOP) featuring:
+A complete console-based banking system built with pure C++ :
 
 ### Features
 
